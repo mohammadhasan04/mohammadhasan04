@@ -1,5 +1,5 @@
 # 💫 About Me:
-I’m a Bachelor of Computer Applications student interested in Artificial Intelligence, Generative AI, and Cloud Computing. I’m an Oracle Cloud Infrastructure Generative AI certified learner with hands-on exposure to OCI, AWS fundamentals, and AI-driven simulations. I enjoy building practical projects in web development, chatbot solutions, and data handling, and I’m continuously learning to strengthen my skills in AI- and cloud-based technologies.
+BCA graduate with hands-on experience in SQL/MySQL database management and full-stack web development using Next.js, TypeScript, and Supabase. Skilled in writing SQL queries, data analysis, and maintaining database records. Demonstrates strong problem-solving, communication, and collaboration skills. Seeking an entry-level Software Developer opportunity to contribute to production-grade projects and deliver real-world impact.
 
 
 ## 🌐 Socials:
