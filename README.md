@@ -2,24 +2,23 @@
 
 ### Frontend & Software Developer | Next.js • React • TypeScript • AI
 
-I'm a **BCA graduate and Frontend & Software Developer** focused on building modern, responsive, and real-world web applications.
+I'm a **BCA graduate and Frontend & Software Developer** focused on building modern, responsive, scalable, and real-world web applications.
 
-I work across **frontend development, APIs, databases, authentication, security, testing, and AI-powered features**, with a strong focus on creating software that is practical, scalable, and maintainable.
+I turn real-world requirements into functional software by combining **frontend engineering, APIs, databases, authentication, security, testing, and AI-powered features**.
 
 ---
 
 ## 🚀 About Me
 
-- 💻 Frontend & Software Developer focused on modern web applications
-- ⚛️ Strong focus on **React.js, Next.js, TypeScript & Tailwind CSS**
-- 📱 Build responsive and mobile-first user experiences
-- 🗄️ Experience with **MySQL, PostgreSQL, Supabase & Prisma**
-- 🔌 Build and integrate **REST APIs and database-driven applications**
-- 🤖 Interested in **Generative AI, LLM applications & AI-assisted development**
-- 🔐 Experience with authentication, RBAC, Row-Level Security and web security
-- 🧪 Familiar with Jest, E2E testing, Lighthouse and accessibility testing
+- 💻 Frontend & Software Developer building modern web applications
+- ⚛️ React.js, Next.js, TypeScript, JavaScript & Tailwind CSS
+- 📱 Responsive, mobile-first & component-driven development
+- 🗄️ MySQL, PostgreSQL, Supabase, Prisma ORM & REST APIs
+- 🤖 Google Gemini API, LLM integration & Generative AI
+- 🔐 Authentication, RBAC, Row-Level Security & web security
+- 🧪 Jest, E2E testing, Lighthouse & WCAG accessibility
 - ☁️ Oracle Cloud Infrastructure Certified Generative AI Professional
-- 🚀 Experience deploying applications using modern cloud platforms
+- 🚀 Experience deploying real-world applications using modern cloud platforms
 
 ---
 
@@ -35,7 +34,7 @@ I work across **frontend development, APIs, databases, authentication, security,
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 
-### Backend & Database
+### Backend & Databases
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
@@ -52,7 +51,7 @@ I work across **frontend development, APIs, databases, authentication, security,
 ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
 
-### Tools & Development
+### Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -75,20 +74,19 @@ I work across **frontend development, APIs, databases, authentication, security,
 
 Civic Connect is a smart civic grievance platform designed to help citizens **report civic issues, track complaints, and interact with structured administrative workflows**.
 
-### What I Built
+### Key Contributions
 
-- 📝 Citizen complaint submission and ticket tracking
-- 📊 Role-based dashboards for Citizens, Staff, Ward Supervisors, City Admins, Taluk Admins and Super Admins
-- 🔄 Complaint status tracking, SLA monitoring and escalation workflows
-- 🤖 Google Gemini integration for AI-assisted complaint enhancement, routing suggestions and image verification
-- 📍 Location-aware civic reporting
-- 🔐 Authentication, Row-Level Security and route protection
-- 🛡️ Security measures including CSP and HSTS
-- 📱 Responsive and mobile-first interface
-- ⚡ Performance-focused implementation with a **95/100 Lighthouse score**
+- 📝 Built a responsive citizen portal for complaint submission and ticket tracking
+- 📊 Developed role-based dashboards for Citizens, Staff, Ward Supervisors, City Admins, Taluk Admins, and Super Admins
+- 🔄 Implemented complaint status tracking, SLA monitoring, and escalation workflows
+- 🔐 Implemented authentication, Row-Level Security, route protection, CSP, and HSTS
+- 🤖 Integrated Google Gemini API for AI-assisted complaint enhancement, routing suggestions, and image verification
+- 📍 Implemented location-aware civic reporting
+- 📱 Designed a responsive, mobile-first user experience
+- ⚡ Achieved a **95/100 Lighthouse performance score** on the live deployment
 
-**Tech:**  
-`Next.js` `React` `TypeScript` `Tailwind CSS` `Supabase` `Google Gemini API` `React Leaflet` `Recharts`
+**Tech Stack:**  
+`Next.js 14` `React 18` `TypeScript` `Tailwind CSS` `Supabase` `Google Gemini API` `React Leaflet` `Recharts`
 
 🔗 **Live Demo:** https://civic-connect-bhatkal.netlify.app/
 
@@ -98,24 +96,24 @@ Civic Connect is a smart civic grievance platform designed to help citizens **re
 
 ## 🛒 COSKO
 
-### Multi-Store Retail Management & POS Platform
+### Multi-Store Retail Management, POS & Operations Platform
 
 **Private Client Project · Software Developer · Oct 2026 – Nov 2026**
 
-COSKO is a multi-store retail management and POS platform designed to support **sales, inventory, store operations, access control, reporting and real-time workflows**.
+COSKO is a multi-store retail management and Point-of-Sale platform built to support **sales, inventory, store operations, access control, reporting, and real-time workflows**.
 
-### What I Built
+### Key Contributions
 
-- 🧾 Responsive POS interface with multi-item carts and printable invoices
-- 🏪 Multi-store workflows with store-level data isolation
-- 👥 Role-based interfaces for Super Admin, Store Manager and Sales Manager
-- 📦 Transaction-safe inventory updates
-- 💰 Tax calculations and localization for India GST, UAE VAT and US Sales Tax
-- ⚡ Real-time cross-device updates using Pusher Channels
-- 📊 Sales and inventory dashboards
-- ☁️ Cloud-based file storage using Cloudflare R2
+- 🧾 Built responsive, mobile-first POS interfaces with multi-item carts, tax calculations, and printable invoices
+- 🏪 Developed multi-store workflows with store-level data isolation
+- 👥 Implemented role-based interfaces for Super Admin, Store Manager, and Sales Manager
+- 📦 Implemented transaction-safe inventory updates
+- 🌍 Added tax localization for India GST, UAE VAT, and US Sales Tax
+- ⚡ Integrated Pusher Channels for real-time cross-device updates
+- 📊 Built sales and inventory dashboards for business operations
+- ☁️ Integrated Cloudflare R2 for cloud-based file storage
 
-**Tech:**  
+**Tech Stack:**  
 `Next.js` `React` `TypeScript` `Tailwind CSS` `MySQL` `Prisma` `Pusher Channels` `Cloudflare R2`
 
 > 🔒 **Private client project:** Source code and confidential implementation details are not publicly available.
@@ -124,54 +122,45 @@ COSKO is a multi-store retail management and POS platform designed to support **
 
 # 💼 Professional Experience
 
-### Software Developer Intern
+## Software Developer Intern
 
-**Innovations Investment Management India Pvt. Ltd. · Bengaluru**
+**Innovations Investment Management India Pvt. Ltd. — Bengaluru**
 
 **Jan 2026 – Feb 2026**
 
-- Optimized MySQL queries using `JOIN`, `WHERE`, `GROUP BY` and related SQL operations
+Worked on database-driven business applications and reporting workflows.
+
+- Optimized MySQL queries using `JOIN`, `WHERE`, `GROUP BY`, and related SQL operations
 - Managed and validated **10,000+ database records**
-- Worked on Laravel-based reporting features
-- Converted raw database records into structured business reports
+- Developed Laravel reporting features
+- Transformed raw database records into structured business reports
 
-### Sales Executive
+---
 
-**Rainbow Flooring · Bhatkal, Karnataka**
+## Sales Executive
+
+**Rainbow Flooring — Bhatkal, Karnataka**
 
 **May 2025 – Nov 2025**
 
-- Supported customer interactions and sales coordination
-- Assisted with order processing and payment records
-- Maintained business records using **Microsoft Excel and Tally Prime**
-- Supported day-to-day retail and wholesale sales operations
+- Supported retail and wholesale sales operations from inquiry through order completion
+- Managed payment records using Tally Prime and Microsoft Excel
+- Cross-checked transaction records against invoices
+- Supported day-to-day sales coordination and business operations
 
 ---
 
-# 🎯 What I Build
+# 📊 What I Build
 
-🌐 Modern Web Applications  
-📱 Responsive & Mobile-First Interfaces  
-📊 Business Dashboards  
-🛒 POS & Inventory Systems  
-🏛️ Civic & Governance Platforms  
-🤖 AI-Powered Applications  
-🗄️ Database-Driven Systems  
-🔐 Secure Role-Based Applications  
-⚡ Performance-Focused Web Experiences
-
----
-
-# 📚 Currently Learning & Improving
-
-- Advanced **Next.js & React**
-- TypeScript architecture
-- AI & LLM-powered applications
-- Backend architecture and APIs
-- Database design and optimization
-- Authentication & application security
-- Testing and software quality
-- Cloud deployment and scalable systems
+- 🌐 Modern Web Applications
+- 📱 Responsive & Mobile-First Interfaces
+- 📊 Business Dashboards & Management Systems
+- 🛒 POS & Inventory Platforms
+- 🏛️ Civic & Governance Applications
+- 🤖 AI-Powered Web Applications
+- 🗄️ Database-Driven Systems
+- 🔐 Secure Role-Based Applications
+- ⚡ Performance-Focused Frontend Experiences
 
 ---
 
@@ -184,13 +173,13 @@ COSKO is a multi-store retail management and POS platform designed to support **
 
 ---
 
-# 📊 GitHub Stats
+# 🎯 Current Focus
 
-![](https://github-readme-stats.vercel.app/api?username=mohammadhasan04&theme=dark&hide_border=false&include_all_commits=true&count_private=false)
+I'm continuously developing my expertise in:
 
-![](https://nirzak-streak-stats.vercel.app/?user=mohammadhasan04&theme=dark&hide_border=false)
+**Next.js • React • TypeScript • AI/LLM Applications • System Design • Databases • Cloud Technologies**
 
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadhasan04&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+My goal is to build software that is **scalable, secure, performant, maintainable, and genuinely useful**.
 
 ---
 
@@ -198,16 +187,14 @@ COSKO is a multi-store retail management and POS platform designed to support **
 
 I'm open to opportunities in:
 
-**Frontend Development · Software Development · React · Next.js · Full-Stack Web Development · AI-Powered Applications**
+**Frontend Development • Software Development • React • Next.js • Full-Stack Web Development • AI-Powered Applications**
 
 📧 **Email:** [mohammadhasan162004@gmail.com](mailto:mohammadhasan162004@gmail.com)
 
-💼 **LinkedIn:** [linkedin.com/in/mohammadhasan04](https://linkedin.com/in/mohammadhasan04)
-
-📱 **Instagram:** [@hasanudyavar04](https://instagram.com/hasanudyavar04)
+💼 **LinkedIn:** [linkedin.com/in/mohammadhasan04](https://www.linkedin.com/in/mohammadhasan04)
 
 ---
 
-### ⭐ If you find my work useful, feel free to explore my repositories and leave a star.
+### ⭐ If you find my work useful, feel free to explore my repositories and leave a star!
 
 **Building. Learning. Improving. Shipping. 🚀**
