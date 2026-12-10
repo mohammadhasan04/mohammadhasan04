@@ -1,18 +1,212 @@
-# 💫 About Me:
-BCA graduate with hands-on experience in SQL/MySQL database management and full-stack web development using Next.js, TypeScript, and Supabase. Skilled in writing SQL queries, data analysis, and maintaining database records. Demonstrates strong problem-solving, communication, and collaboration skills. Seeking an entry-level Software Developer opportunity to contribute to production-grade projects and deliver real-world impact.
+👋 Hi, I'm Mohammad Hasan
 
+Frontend & Software Developer | Next.js • React • TypeScript • AI
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/hasanudyavar04) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/mohammad-hasan04) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mohammadhasan162004@gmail.com) 
+I'm a BCA graduate and Frontend & Software Developer focused on building modern, responsive, and real-world web applications.
 
-# 💻 Tech Stack:
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![PowerShell](https://img.shields.io/badge/PowerShell-%235391FE.svg?style=for-the-badge&logo=powershell&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![TypeScript](https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Azure](https://img.shields.io/badge/azure-%230072C6.svg?style=for-the-badge&logo=microsoftazure&logoColor=white) ![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=Cloudflare&logoColor=white) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white) ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white) ![Netlify](https://img.shields.io/badge/netlify-%23000000.svg?style=for-the-badge&logo=netlify&logoColor=#00C7B7) ![WordPress](https://img.shields.io/badge/WordPress-%23117AC9.svg?style=for-the-badge&logo=WordPress&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) ![NestJS](https://img.shields.io/badge/nestjs-%23E0234E.svg?style=for-the-badge&logo=nestjs&logoColor=white) ![NPM](https://img.shields.io/badge/NPM-%23CB3837.svg?style=for-the-badge&logo=npm&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Illustrator](https://img.shields.io/badge/adobe%20illustrator-%23FF9A00.svg?style=for-the-badge&logo=adobe%20illustrator&logoColor=white) ![Adobe InDesign](https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366) ![Adobe Lightroom](https://img.shields.io/badge/Adobe%20Lightroom-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom&logoColor=white) ![Adobe Lightroom Classic](https://img.shields.io/badge/Adobe%20Lightroom%20Classic-31A8FF.svg?style=for-the-badge&logo=Adobe%20Lightroom%20Classic&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![Affinity Photo](https://img.shields.io/badge/affinityphoto-%237E4DD2.svg?style=for-the-badge&logo=affinity-photo&logoColor=white) ![Affinity Designer](https://img.shields.io/badge/affinity%20desginer-%231B72BE.svg?style=for-the-badge&logo=affinity-designer&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white) ![Framer](https://img.shields.io/badge/Framer-black?style=for-the-badge&logo=framer&logoColor=blue) ![Sketch Up](https://img.shields.io/badge/SketchUp-005F9E?style=for-the-badge&logo=sketchup&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) ![Prettier](https://img.shields.io/badge/prettier-%23F7B93E.svg?style=for-the-badge&logo=prettier&logoColor=black) ![Raspberry Pi](https://img.shields.io/badge/-Raspberry_Pi-C51A4A?style=for-the-badge&logo=Raspberry-Pi) ![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=for-the-badge&logo=Twilio&logoColor=white) ![Uber](https://img.shields.io/badge/Uber-%23000000.svg?style=for-the-badge&logo=Uber&logoColor=white) ![Epic Games](https://img.shields.io/badge/epicgames-%23313131.svg?style=for-the-badge&logo=epicgames&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white) ![Airbnb](https://img.shields.io/badge/Airbnb-%23ff5a5f.svg?style=for-the-badge&logo=Airbnb&logoColor=white) ![Cisco](https://img.shields.io/badge/cisco-%23049fd9.svg?style=for-the-badge&logo=cisco&logoColor=black) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Meta](https://img.shields.io/badge/Meta-%230467DF.svg?style=for-the-badge&logo=Meta&logoColor=white) ![Home Assistant](https://img.shields.io/badge/home%20assistant-%2341BDF5.svg?style=for-the-badge&logo=home-assistant&logoColor=white) ![Wireguard](https://img.shields.io/badge/wireguard-%2388171A.svg?style=for-the-badge&logo=wireguard&logoColor=white) ![Xbox](https://img.shields.io/badge/xbox-%23107C10.svg?style=for-the-badge&logo=xbox&logoColor=white) ![PlayStation Network](https://img.shields.io/badge/PSN-%230070D1.svg?style=for-the-badge&logo=Playstation&logoColor=white) ![Unity](https://img.shields.io/badge/unity-%23000000.svg?style=for-the-badge&logo=unity&logoColor=white) ![OpenGL](https://img.shields.io/badge/OpenGL-white?logo=OpenGL&style=for-the-badge) ![Ubisoft](https://img.shields.io/badge/Ubisoft-%23F5F5F5.svg?style=for-the-badge&logo=Ubisoft&logoColor=black) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=mohammadhasan04&theme=dark&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=mohammadhasan04&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadhasan04&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
+I work across frontend development, APIs, databases, authentication, security, testing, and AI-powered features, with a strong focus on creating software that is practical, scalable, and maintainable.
 
 ---
-[![](https://visitcount.itsvg.in/api?id=mohammadhasan04&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+🚀 About Me
+
+- 💻 Frontend & Software Developer focused on modern web applications
+- ⚛️ Strong focus on React.js, Next.js, TypeScript & Tailwind CSS
+- 📱 Build responsive and mobile-first user experiences
+- 🗄️ Experience with MySQL, PostgreSQL, Supabase & Prisma
+- 🔌 Build and integrate REST APIs and database-driven applications
+- 🤖 Interested in Generative AI, LLM applications & AI-assisted development
+- 🔐 Experience with authentication, RBAC, Row-Level Security and web security
+- 🧪 Familiar with Jest, E2E testing, Lighthouse and accessibility testing
+- ☁️ Oracle Cloud Infrastructure Certified Generative AI Professional
+- 🚀 Experience deploying applications using modern cloud platforms
+
+---
+
+🛠️ Tech Stack
+
+Frontend
+
+"HTML5" (https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+"CSS3" (https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+"JavaScript" (https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+"TypeScript" (https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+"React" (https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+"Next.js" (https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
+"Tailwind CSS" (https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+
+Backend & Database
+
+"Node.js" (https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)
+"MySQL" (https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+"PostgreSQL" (https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+"Supabase" (https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
+"Prisma" (https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)
+"REST API" (https://img.shields.io/badge/REST%20API-005571?style=for-the-badge)
+
+AI & Cloud
+
+"Google Gemini" (https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white)
+"Oracle Cloud" (https://img.shields.io/badge/Oracle%20Cloud-F80000?style=for-the-badge&logo=oracle&logoColor=white)
+"Cloudflare" (https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+"Netlify" (https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white)
+"Vercel" (https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+
+Tools & Development
+
+"Git" (https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+"GitHub" (https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+"VS Code" (https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+"Postman" (https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+Testing & Security
+
+"Jest" "E2E Testing" "RBAC Testing" "Lighthouse" "WCAG" "Supabase RLS" "CSP" "HSTS"
+
+---
+
+⭐ Featured Projects
+
+🏛️ Civic Connect
+
+AI-Powered Civic Grievance Management Platform
+
+Final-Year Project · Mar 2026 – May 2026
+
+Civic Connect is a smart civic grievance platform designed to help citizens report civic issues, track complaints, and interact with structured administrative workflows.
+
+What I Built
+
+- 📝 Citizen complaint submission and ticket tracking
+- 📊 Role-based dashboards for Citizens, Staff, Ward Supervisors, City Admins, Taluk Admins and Super Admins
+- 🔄 Complaint status tracking, SLA monitoring and escalation workflows
+- 🤖 Google Gemini integration for AI-assisted complaint enhancement, routing suggestions and image verification
+- 📍 Location-aware civic reporting
+- 🔐 Authentication, Row-Level Security and route protection
+- 🛡️ Security measures including CSP and HSTS
+- 📱 Responsive and mobile-first interface
+- ⚡ Performance-focused implementation with a 95/100 Lighthouse score
+
+Tech:
+"Next.js" "React" "TypeScript" "Tailwind CSS" "Supabase" "Google Gemini API" "React Leaflet" "Recharts"
+
+🔗 Live Demo: https://civic-connect-bhatkal.netlify.app/
+🔗 Source Code: https://github.com/mohammadhasan04/Civic-Connect
+
+---
+
+🛒 COSKO
+
+Multi-Store Retail Management & POS Platform
+
+Private Client Project · Software Developer · Oct 2026 – Nov 2026
+
+COSKO is a multi-store retail management and POS platform designed to support sales, inventory, store operations, access control, reporting and real-time workflows.
+
+What I Built
+
+- 🧾 Responsive POS interface with multi-item carts and printable invoices
+- 🏪 Multi-store workflows with store-level data isolation
+- 👥 Role-based interfaces for Super Admin, Store Manager and Sales Manager
+- 📦 Transaction-safe inventory updates
+- 💰 Tax calculations and localization for India GST, UAE VAT and US Sales Tax
+- ⚡ Real-time cross-device updates using Pusher Channels
+- 📊 Sales and inventory dashboards
+- ☁️ Cloud-based file storage using Cloudflare R2
+
+Tech:
+"Next.js" "React" "TypeScript" "Tailwind CSS" "MySQL" "Prisma" "Pusher Channels" "Cloudflare R2"
+
+«🔒 Private client project: Source code and confidential implementation details are not publicly available.»
+
+---
+
+💼 Professional Experience
+
+Software Developer Intern
+
+Innovations Investment Management India Pvt. Ltd. · Bengaluru
+
+Jan 2026 – Feb 2026
+
+- Optimized MySQL queries using "JOIN", "WHERE", "GROUP BY" and related SQL operations
+- Managed and validated 10,000+ database records
+- Worked on Laravel-based reporting features
+- Converted raw database records into structured business reports
+
+Sales Executive
+
+Rainbow Flooring · Bhatkal, Karnataka
+
+May 2025 – Nov 2025
+
+- Supported customer interactions and sales coordination
+- Assisted with order processing and payment records
+- Maintained business records using Microsoft Excel and Tally Prime
+- Supported day-to-day retail and wholesale sales operations
+
+---
+
+🎯 What I Build
+
+🌐 Modern Web Applications
+📱 Responsive & Mobile-First Interfaces
+📊 Business Dashboards
+🛒 POS & Inventory Systems
+🏛️ Civic & Governance Platforms
+🤖 AI-Powered Applications
+🗄️ Database-Driven Systems
+🔐 Secure Role-Based Applications
+⚡ Performance-Focused Web Experiences
+
+---
+
+📚 Currently Learning & Improving
+
+- Advanced Next.js & React
+- TypeScript architecture
+- AI & LLM-powered applications
+- Backend architecture and APIs
+- Database design and optimization
+- Authentication & application security
+- Testing and software quality
+- Cloud deployment and scalable systems
+
+---
+
+📜 Certifications
+
+- ☁️ Oracle Cloud Infrastructure 2025 Certified Generative AI Professional — Oracle
+- ☁️ AWS Solutions Architecture — AWS APAC
+- 🤖 GenAI-Powered Data Analytics Virtual Experience — Tata via Forage
+- 🛡️ Cyber Job Simulation — Deloitte Australia via Forage
+
+---
+
+📊 GitHub Stats
+
+https://github-readme-stats.vercel.app/api?username=mohammadhasan04&theme=dark&hide_border=false&include_all_commits=true&count_private=false
+
+https://nirzak-streak-stats.vercel.app/?user=mohammadhasan04&theme=dark&hide_border=false
+
+https://github-readme-stats.vercel.app/api/top-langs/?username=mohammadhasan04&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact
+
+---
+
+🤝 Let's Connect
+
+I'm open to opportunities in:
+
+Frontend Development · Software Development · React · Next.js · Full-Stack Web Development · AI-Powered Applications
+
+📧 Email: "mohammadhasan162004@gmail.com" (mailto:mohammadhasan162004@gmail.com)
+
+💼 LinkedIn: "linkedin.com/in/mohammadhasan04" (https://linkedin.com/in/mohammadhasan04)
+
+📱 Instagram: "@hasanudyavar04" (https://instagram.com/hasanudyavar04)
+
+---
+
+⭐ If you find my work useful, feel free to explore my repositories and leave a star.
+
+Building. Learning. Improving. Shipping. 🚀
